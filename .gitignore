@@ -122,7 +122,6 @@ celerybeat.pid
 *.sage.py
 
 # Environments
-.env
 .venv
 env/
 venv/
@@ -164,7 +163,6 @@ cython_debug/
 Crawl4AI.egg-info/
 Crawl4AI.egg-info/*
 crawler_data.db
-.vscode/
 .tests/
 .test_pads/
 test_pad.py
@@ -215,3 +213,5 @@ todo_executor.md
 protect-all-except-feature.sh
 manage-collab.sh
 publish.sh
+config.bat
+node_modules
